@@ -36,14 +36,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--avxd8qfw4kht-g37ta9713ca.monterland.net/)
-* [优化线路2](https://xn--79bhq2m5zrdw-hm0u485ap74a7ng.monterland.net/)
-* [优化线路3](https://xn--j2zd96qxce84-9c6sz57at20ayiz.monterland.net/)
-* [优化线路4](https://xn--pgs3k4dfhtaj-sq3to75ht59aqka.monterland.net/)
-* [优化线路5](https://xn--x72vyfsgt9dc-8x4sv35b8r1bf98g.gameslobby.net/)
-* [优化线路6](https://xn--a2r3d59exy8v-2o0u097i3d1agj2n.gameslobby.net/)
-* [优化线路7](https://xn--6w45sk8ey79b-is6sz21ali0dmo8b.gameslobby.net/)
-* [优化线路8](https://xn--5cr3v47f9mze-2b9xg35p0qvafi2i.gameslobby.net/)
+* [优化线路1](https://xn--a679b5rzs4x-1e9rn6pm80nl0n.monterland.net/)
+* [优化线路2](https://xn--27tadvpyxmb-e28rr84khz5d9nwf.monterland.net/)
+* [优化线路3](https://xn--y8ah46enpuj-p38ws0g9fy60z.monterland.net/)
+* [优化线路4](https://xn--ucjhs2bwme6-j52vo3gvu3jhftd.monterland.net/)
+* [优化线路5](https://xn--njw4y2kbgz3-cg0ro1zip6cwp5b.gameslobby.net/)
+* [优化线路6](https://xn--s23nt47ykmu-vx8wlgu4jhv7h.gameslobby.net/)
+* [优化线路7](https://xn--cpfa5dqj386-866r1cq197axh6b.gameslobby.net/)
+* [优化线路8](https://xn--nq4tbhckzva-ze9qn70lhe7bsw4i.gameslobby.net/)
 
 > ⚠️ **请认准本仓库发布的官方地址。**  
 > 如果某个地址暂时无法访问，请尝试其他备用地址或等待更新。
