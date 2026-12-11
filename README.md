@@ -36,14 +36,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--g8pnyr5x2w-315q655pbeav9a.szchenfeng.net/)
-* [优化线路2](https://xn--tx5uh9q3bv-ru1wt1kux8fhb1d.szchenfeng.net/)
-* [优化线路3](https://xn--g6kqazym7u-pf2pqnhl275s.szchenfeng.net/)
-* [优化线路4](https://xn--wy5qjhv86t-3q5q502uu0wcb21d.szchenfeng.net/)
-* [优化线路5](https://xn--9fncb3rqax-uj0t559l0dehv5i.bboyshop.net/)
-* [优化线路6](https://xn--8axqk6m54p-fh2ta154wvh2d.bboyshop.net/)
-* [优化线路7](https://xn--9acvy72heq-113ti10k68jh56e.bboyshop.net/)
-* [优化线路8](https://xn--nzv8752ebm-f91v610askcsx80a.bboyshop.net/)
+* [优化线路1](https://xn--6ebmpfw7aug-wu6ri46sipyetsb.szchenfeng.net/)
+* [优化线路2](https://xn--8vfkgdhamy6-569rw2mv29adrt.szchenfeng.net/)
+* [优化线路3](https://xn--xshv5cyuzan-yg6t126k35zhwgf.szchenfeng.net/)
+* [优化线路4](https://xn--hrcmbj2etwq-899ri58b7vg845a.szchenfeng.net/)
+* [优化线路5](https://xn--g5qe9cda7nt-v78ri12l8s9ky7ra.bboyshop.net/)
+* [优化线路6](https://xn--4dhyf3a5req-ix9qj16o0ki3m5f.bboyshop.net/)
+* [优化线路7](https://xn--shveg8dmr97-7y9qzl4278b1jod.bboyshop.net/)
+* [优化线路8](https://xn--d5qmfv872ue-4i0sh71etn3d6zwe.bboyshop.net/)
 
 > ⚠️ **请认准本仓库发布的官方地址。**  
 > 如果某个地址暂时无法访问，请尝试其他备用地址或等待更新。
