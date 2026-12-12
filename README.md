@@ -36,14 +36,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn--mhs759zugabr-t78t061g786aqy6d.szchenfeng.net/)
-* [优化线路2](https://xn--pv74xn8bhek5-ft4sw59bei2cclv.szchenfeng.net/)
-* [优化线路3](https://xn--mpsz9afyx3t7-0v4soa706j1h6q.szchenfeng.net/)
-* [优化线路4](https://xn--rd5sgbjvk84w-sq3tq36jid8cpiwd.szchenfeng.net/)
-* [优化线路5](https://xn--qfrkzvj7p24u-gh5sm030azi2bux4i.tsxy1956.com/)
-* [优化线路6](https://xn--rdvswq3m5jf7-ll11a990wj7rw4n.tsxy1956.com/)
-* [优化线路7](https://xn--89mp26re7bkh-sq3t3402agy4ba.tsxy1956.com/)
-* [优化线路8](https://xn--yabm5fxdkzc7-0r9u93qn60cvdl.tsxy1956.com/)
+* [优化线路1](https://xn--etnhcgyaq28-hy3sx97ffr2ch7b.szchenfeng.net/)
+* [优化线路2](https://xn--2v9t3pr8x7y-7c3sn25g8da48g.szchenfeng.net/)
+* [优化线路3](https://xn--jy9dgmuhpx4-yo8qu7c242fpxx.szchenfeng.net/)
+* [优化线路4](https://xn--jdvw69bqgp2-wu6rku065umi1i.szchenfeng.net/)
+* [优化线路5](https://xn--5jagw9cve3t-je3xo38cf9ab702a.tsxy1956.com/)
+* [优化线路6](https://xn--ue24qfr3sap-e13vr80l30kuu9e.tsxy1956.com/)
+* [优化线路7](https://xn--cp3agrkj9u6-9q3sf38ch3y7n7f.tsxy1956.com/)
+* [优化线路8](https://xn--96saemb4tnx-9q3sm17pmr1eftwb.tsxy1956.com/)
 
 > ⚠️ **请认准本仓库发布的官方地址。**  
 > 如果某个地址暂时无法访问，请尝试其他备用地址或等待更新。
