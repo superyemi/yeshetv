@@ -36,14 +36,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://tpnb29xhq58v.szchenfeng.net/)
-* [优化线路2](https://5bydcg7fr9qz.szchenfeng.net/)
-* [优化线路3](https://pynav3recx7k.szchenfeng.net/)
-* [优化线路4](https://upks73bwcgyv.szchenfeng.net/)
-* [优化线路5](https://9vycjaxkq4be.tsxy1956.com/)
-* [优化线路6](https://s28z9ywbfuep.tsxy1956.com/)
-* [优化线路7](https://fc42nae3guq6.tsxy1956.com/)
-* [优化线路8](https://hm9z7tbgs5xj.tsxy1956.com/)
+* [优化线路1](https://fnpt9e6gm5xs3.szchenfeng.net/)
+* [优化线路2](https://3rt6cxu5f4s2v.szchenfeng.net/)
+* [优化线路3](https://bgmwhnvkzaer9.szchenfeng.net/)
+* [优化线路4](https://2qjts68p4gawr.szchenfeng.net/)
+* [优化线路5](https://d5rwm3p2h9s8e.tsxy1956.com/)
+* [优化线路6](https://3cs4mar8yv5pn.tsxy1956.com/)
+* [优化线路7](https://t726fnvm84zya.tsxy1956.com/)
+* [优化线路8](https://p3jufagtxw5mc.tsxy1956.com/)
 
 > ⚠️ **请认准本仓库发布的官方地址。**  
 > 如果某个地址暂时无法访问，请尝试其他备用地址或等待更新。
