@@ -36,14 +36,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn---6scdg52zty9k-2f5ua4199qgusb.szchenfeng.net/)
-* [优化线路2](https://xn---yjvh7dtbw9gu-hp8v9861corvcb0g.szchenfeng.net/)
-* [优化线路3](https://xn---d3upyj7vagbt-ol3vy19t7d3hhfg.szchenfeng.net/)
-* [优化线路4](https://xn---g9htzc3qf8pk-200vgdw611bywuc.szchenfeng.net/)
-* [优化线路5](https://xn---f5hnv4xyczt3-o42ud82jyfi0m9n.wanjiapu.net/)
-* [优化线路6](https://xn---gukw7h2drejm-9z0ui6ba1194e.wanjiapu.net/)
-* [优化线路7](https://xn---4qm5tdwch6zj-2y0vf2zs97a498h.wanjiapu.net/)
-* [优化线路8](https://xn---wx8vd9ye4nps-vl81au83rp18ez9k.wanjiapu.net/)
+* [优化线路1](https://v26kzjcdygua.szchenfeng.net/)
+* [优化线路2](https://p4ctvuh7jae5.szchenfeng.net/)
+* [优化线路3](https://afs54meng6uj.szchenfeng.net/)
+* [优化线路4](https://y9af783xjnms.szchenfeng.net/)
+* [优化线路5](https://h5r7q6gv2n4d.wanjiapu.net/)
+* [优化线路6](https://5rec39qhxwmy.wanjiapu.net/)
+* [优化线路7](https://f9mztecbynv4.wanjiapu.net/)
+* [优化线路8](https://85f6vj47wpar.wanjiapu.net/)
 
 > ⚠️ **请认准本仓库发布的官方地址。**  
 > 如果某个地址暂时无法访问，请尝试其他备用地址或等待更新。
