@@ -36,14 +36,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://9jvnfb45udhgqp.szchenfeng.net/)
-* [优化线路2](https://65q8t3curj94ga.szchenfeng.net/)
-* [优化线路3](https://kf9zg7vxmcwu2d.szchenfeng.net/)
-* [优化线路4](https://56r7mx342ndszk.szchenfeng.net/)
-* [优化线路5](https://97cemvz526bagp.wanjiapu.net/)
-* [优化线路6](https://wyr2mgtu5sac7x.wanjiapu.net/)
-* [优化线路7](https://7e52tygr8mds4x.wanjiapu.net/)
-* [优化线路8](https://grs9kyjcqxw8am.wanjiapu.net/)
+* [优化线路1](https://xn---xz89eawy3t-0q8qg64vba3146h.taso360.com/)
+* [优化线路2](https://xn---ybgn46x3fr-1v4su74fgf7fsgze.taso360.com/)
+* [优化线路3](https://xn---zs8e6twnvr-e48q52bh787ag4wd.taso360.com/)
+* [优化线路4](https://xn---yvhb9ke85x-ze9qn14ap55e9s6c.taso360.com/)
+* [优化线路5](https://xn---9uzwpx8dh3-gp7sy05u22ca.qiso360.net/)
+* [优化线路6](https://xn---aqz6m2phrv-hc3r152jhnu9g6l.qiso360.net/)
+* [优化线路7](https://xn---yuwshv9gqf-3t4u71x945njdqb.qiso360.net/)
+* [优化线路8](https://xn---c9t78xp2dq-n96re273a1sueyo2a.qiso360.net/)
 
 > ⚠️ **请认准本仓库发布的官方地址。**  
 > 如果某个地址暂时无法访问，请尝试其他备用地址或等待更新。
