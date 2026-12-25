@@ -36,14 +36,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://xn---vc95pj2yz7s4-9u1u059q8dghpw.taso360.com/)
-* [优化线路2](https://xn---g25wadrxqubh-vd8vt86flg2a4d7f.taso360.com/)
-* [优化线路3](https://xn---pxge9mth86ck-o53xa8232kizxd.taso360.com/)
-* [优化线路4](https://xn---7u8sz6thv42c-hk1u738jo9ilop.taso360.com/)
-* [优化线路5](https://xn---23snhmgf5trq-9p62az71w0y0bba.qiso360.net/)
-* [优化线路6](https://xn---yh9j8xk5gbqf-vm3um0qu35bhr1a.qiso360.net/)
-* [优化线路7](https://xn---j6dfxb8wu7v9-o42ua9827c1q8c.qiso360.net/)
-* [优化线路8](https://xn---peuk2jqnba78-hn2vi17r01giv7t.qiso360.net/)
+* [优化线路1](https://xn---x87y5fr3ckvm-2y2zu6mxywhx6q.taso360.com/)
+* [优化线路2](https://xn---6avugyx7tf8z-2y2zk6l7q1tba.taso360.com/)
+* [优化线路3](https://xn---vpy7cuw2q8k9-h50u978di3swg4a.taso360.com/)
+* [优化线路4](https://xn---xub4hetkq8p9-2t3u445pwvxdpy3b.taso360.com/)
+* [优化线路5](https://xn---2jx5sbwgkd8f-vs1u973p6gfnq2k.qiso360.net/)
+* [优化线路6](https://xn---3nma8ur9kty2-vx4x969zvoxdd9n.qiso360.net/)
+* [优化线路7](https://xn---5zmy9xja8tqw-ol3v496p98p9pa.qiso360.net/)
+* [优化线路8](https://xn---yhp36amecqjs-hz4ui17ogfmxu0k.qiso360.net/)
 
 > ⚠️ **请认准本仓库发布的官方地址。**  
 > 如果某个地址暂时无法访问，请尝试其他备用地址或等待更新。
