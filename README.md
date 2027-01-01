@@ -36,14 +36,14 @@
 
 > 🇨🇳 **大陆用户可直接访问，地址会不定期更新**
 
-* [优化线路1](https://jumxbc42f5gp.taso360.com/)
-* [优化线路2](https://qkvbdn6gcrjm.taso360.com/)
-* [优化线路3](https://uvqrykwxcf5m.taso360.com/)
-* [优化线路4](https://fc2kt489uj5x.taso360.com/)
-* [优化线路5](https://rayqk7whducg.qiso360.net/)
-* [优化线路6](https://k2qv5t3afyr7.qiso360.net/)
-* [优化线路7](https://ctj2s5puv7kn.qiso360.net/)
-* [优化线路8](https://nc7w3jtsam6k.qiso360.net/)
+* [优化线路1](https://ymp4nerfgdvtu.taso360.com/)
+* [优化线路2](https://cqfet6zdgu2wm.taso360.com/)
+* [优化线路3](https://pcy8v7fghur42.taso360.com/)
+* [优化线路4](https://5rkxqt9av8zmj.taso360.com/)
+* [优化线路5](https://r2xpd7fu49yht.qiso360.net/)
+* [优化线路6](https://6t74pqcanyhr2.qiso360.net/)
+* [优化线路7](https://jbzus5tqp76mk.qiso360.net/)
+* [优化线路8](https://d65grahnf4wyu.qiso360.net/)
 
 > ⚠️ **请认准本仓库发布的官方地址。**  
 > 如果某个地址暂时无法访问，请尝试其他备用地址或等待更新。
